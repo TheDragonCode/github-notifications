@@ -178,16 +178,10 @@ notifications read -n --except-mentions --with-open
 
 This package is licensed under the [MIT License](LICENSE).
 
-[badge_build]:          https://img.shields.io/github/actions/workflow/status/TheDragonCode/github-notifications/tests.yml?style=flat-square
-
-[badge_downloads]:      https://img.shields.io/packagist/dt/dragon-code/github-notifications.svg?style=flat-square
-
-[badge_license]:        https://img.shields.io/packagist/l/dragon-code/github-notifications.svg?style=flat-square
-
-[badge_stable]:         https://img.shields.io/github/v/release/TheDragonCode/github-notifications?label=stable&style=flat-square
-
-[link_build]:           https://github.com/TheDragonCode/github-notifications/actions
-
-[link_license]:         LICENSE
-
-[link_packagist]:       https://packagist.org/packages/dragon-code/github-notifications
+[badge_build]: https://img.shields.io/github/actions/workflow/status/TheDragonCode/github-notifications/tests.yml?style=flat-square
+[badge_downloads]: https://img.shields.io/packagist/dt/dragon-code/github-notifications.svg?style=flat-square
+[badge_license]: https://img.shields.io/packagist/l/dragon-code/github-notifications.svg?style=flat-square
+[badge_stable]: https://img.shields.io/github/v/release/TheDragonCode/github-notifications?label=stable&style=flat-square
+[link_build]: https://github.com/TheDragonCode/github-notifications/actions
+[link_license]: LICENSE
+[link_packagist]: https://packagist.org/packages/dragon-code/github-notifications
